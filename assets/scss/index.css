@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  animation-duration: 2s;
+}
+
+body {
+  background-image: url(../images/mainbg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.row {
+  width: 100%;
+  display: flex;
+}
+
+.btn {
+  width: 100%;
+  outline: 0;
+  border: 0;
+  background-color: #dedede;
+  color: #000000;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 12px;
+  border-radius: 4px;
+  text-align: center;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #d1d1d1;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2), 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: scale(1.05);
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+}
+.hero .container {
+  height: 100%;
+}
+.hero .container .row {
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+}
+.hero .container .row h1 {
+  font-size: 36px;
+}
+.hero .container .row h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+.hero .container .row .btn {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.story {
+  width: 100%;
+  height: 100vh;
+}
+.story .container {
+  height: 100%;
+}
+.story .container .row {
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 48px;
+  padding: 96px 0;
+}
+.story .container .row .storyText {
+  font-size: 24px;
+  color: #dedede;
+}
+.story .container .row .questionBox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.story .container .row .questionBox .leftSide,
+.story .container .row .questionBox .rightSide {
+  width: 50%;
+  height: 100%;
+  display: flex;
+}
+.story .container .row .questionBox .leftSide {
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  position: relative;
+  padding: 12px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.story .container .row .questionBox .leftSide img {
+  width: 128px;
+  height: 128px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  position: absolute;
+}
+.story .container .row .questionBox .leftSide img:nth-of-type(1) {
+  top: 12px;
+  left: 12px;
+  transform: rotate(90deg);
+}
+.story .container .row .questionBox .leftSide img:nth-of-type(2) {
+  top: 12px;
+  right: 12px;
+  transform: rotate(180deg);
+}
+.story .container .row .questionBox .leftSide img:nth-of-type(3) {
+  bottom: 12px;
+  left: 12px;
+  transform: rotate(360deg);
+}
+.story .container .row .questionBox .leftSide img:nth-of-type(4) {
+  bottom: 12px;
+  right: 12px;
+  transform: rotate(270deg);
+}
+.story .container .row .questionBox .leftSide .question {
+  font-size: 24px;
+  font-weight: 500;
+  color: #dedede;
+}
+.story .container .row .questionBox .rightSide {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+}/*# sourceMappingURL=index.css.map */
